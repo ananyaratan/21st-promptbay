@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #09090b;
+  color: #f4f4f5;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+}
+
+.folder-3d-wrap {
+  perspective: 800px;
+}
+
+.folder-3d {
+  transform: rotateX(12deg) rotateY(-18deg) rotateZ(-4deg);
+  transform-style: preserve-3d;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card-wrap:hover .folder-3d {
+  transform: rotateX(4deg) rotateY(-6deg) rotateZ(-1deg) scale(1.04);
+}
